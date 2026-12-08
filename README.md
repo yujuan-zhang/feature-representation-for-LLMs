@@ -115,7 +115,7 @@ The feature representation used the pre-trained protein model ESM2 developed by 
 
 The amino acid sequence is also divided into 10 equal-length segments, and the mean of the representations of the amino acid characters in each segment is calculated, yielding the ‘segment0–9’ mean features. The specific segmentation and calculation methods are as follows:
 
-![](https://github.com/yujuan-zhang/libocell-file/blob/master/feature-representation-for-LLMs/Segmentation%20Formula.png)
+![](docs/images/segmentation-formula.png)
 
 where `L` represents the sequence length, `N` is the number of segments, set to 10 in this study, `S` represents the size of each segment, `R` is the remainder, `Ei`is the ending position, `H` symbolizes the hidden layer feature representations corresponding to the amino acid sequence, `Subi` is the result of the feature representation for residue in each segment, and by further averaging to get each segment mean features, `i` represents the specific segment within the given `N`.
 
@@ -545,7 +545,7 @@ This section provides a convenient example for efficiently accomplishing the pro
 
 ### Model Interpretation
 
-![](https://github.com/yujuan-zhang/libocell-file/blob/master/feature-representation-for-LLMs/Work_procedure.png)
+![](docs/images/work-procedure.png)
 
 We employed three interpretability methods, DeepExplainer, Integrated Gradient, and Tree SHAP. Using these interpretability methods, we calculated feature importance. For details on the calculation methods and further feature importance visualization, please refer to the [methods](https://github.com/yujuan-zhang/feature-representation-for-LLMs/tree/main/Model/Model%20interpretation). The running steps for these methods are: `RF_Tree_shap` , `DNN_explainer_shap`or `IG` step -> `Average feature importance calculation` step -> `Swarm plot visualization` step.
 
