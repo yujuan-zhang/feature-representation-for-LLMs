@@ -1,5 +1,7 @@
 # Feature Representation for LLMs
 
+> **Publication:** *Briefings in Bioinformatics* (2024). [Read the paper](https://doi.org/10.1093/bib/bbad534).
+
 ## What it does
 
 Use protein-language-model features to predict where a protein is located
