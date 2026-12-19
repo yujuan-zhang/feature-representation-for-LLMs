@@ -1,6 +1,6 @@
 # Feature Representation for LLMs
 
-> **Publication:** *Briefings in Bioinformatics* (2024). [Read the paper](https://doi.org/10.1093/bib/bbad534).
+> **Publication:** Zeyu Luo, Rui Wang, Yawen Sun, Junhao Liu, Zongqing Chen, Yu-Juan Zhang. Interpretable feature extraction and dimensionality reduction in ESM2 for protein localization prediction. *Briefings in Bioinformatics*, 2024, 25(2): bbad534. [https://doi.org/10.1093/bib/bbad534](https://doi.org/10.1093/bib/bbad534)
 
 ## What it does
 
@@ -593,7 +593,7 @@ In this study, we employed UDSMProt, Doc2vec models (sequence2_doc2vec and seque
 
 If our work has contributed to your research, we would greatly appreciate it if you could cite our work as follows.
 
-Zeyu Luo, Rui Wang, Yawen Sun, Junhao Liu, Zongqing Chen, Yu-Juan Zhang, Interpretable feature extraction and dimensionality reduction in ESM2 for protein localization prediction, *Briefings in Bioinformatics*, Volume 25, Issue 2, March 2024, bbad534, https://doi.org/10.1093/bib/bbad534.
+Zeyu Luo, Rui Wang, Yawen Sun, Junhao Liu, Zongqing Chen, Yu-Juan Zhang. Interpretable feature extraction and dimensionality reduction in ESM2 for protein localization prediction. *Briefings in Bioinformatics*, 2024, 25(2): bbad534. [https://doi.org/10.1093/bib/bbad534](https://doi.org/10.1093/bib/bbad534)
 
 If you are using the ESM-2 model in your project or research,  please refer to original work completed by the authors: Lin, Z., et al., Evolutionary-scale prediction of atomic level protein structure with a language model. bioRxiv, 2022: p. 2022.07.20.500902.
 
